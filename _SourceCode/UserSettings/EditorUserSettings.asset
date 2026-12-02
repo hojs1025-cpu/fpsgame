@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 5
+  m_ConfigSettings:
+    GraphicsSettingsInspector_UserSettings:
+      value: 18134705175a055722080a3115371d4a0d55006876786860616b0471b8b07a68ffab74f9ee2a3a30300cea1a11320d0beb1a0c25f7060f494b4cc80018eb09361fc211cb1f862d19c51d19dcc413d6ade0d8ddfcddf9f4d9d29195fcfde6ebeae6f0a9c9afa6f8c5b89ff7a1aacececac4eba4d7c9d28bda
+      flags: 0
+    QuickInstaller_com.unity.multiplayer.center_installRecorded:
+      value: 2550581500
+      flags: 0
+    QuickInstaller_com.unity.purchasing_installRecorded:
+      value: 2550581500
+      flags: 0
+    QuickInstaller_com.unity.services.levelplay_installRecorded:
+      value: 2550581500
+      flags: 0
+    QuickInstaller_com.unity.services.vivox_installRecorded:
+      value: 2550581500
+      flags: 0
+    RecentlyUsedSceneGuid-0:
+      value: 0255010552575f0a555b5f2449205b4410161b7e7b7b766878784436e0b46c61
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 5b03040006035c02550a0a2043700b44464e40297a2c77612e7e4964e4b93669
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5105515651515b085a5b0d711171594441151d79757a75687e794b62e3b8626c
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 5603035654530c0354085c74157a5e44464f4a29747b72682c2b1931e1b8603e
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 0008525e03530f595e5e0f7045745b444e4f4a297e7124332e7b496bb4e66261
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 5007075e54575e0c0859087249205a44414f4f7d747073687f781e61b3e2676e
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5050015756000f5a550b0d2745730a444e151a782e2a72677979486abbb06c3a
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 01020c50000d0f595f0d0a7243740a44464e1a72297c74327f7a1f66b0e43760
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 0554045006565d0d5c5d0e7541220b444e164b7b2d2b2463747b1b30b2e66439
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 530503005d570f035f595d764425094614401b7d7a2c7435747b4b36b7e16d3d
+      flags: 0
+    lightmappingBakingProfile:
+      value: 51
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 5
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
+  m_CompressAssetsOnImport: 1
+  m_VCAutoRevertUnchangedFiles: 0
