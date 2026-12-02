@@ -1,0 +1,315 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 906058b51c8656a41894416e3eebcdf1, type: 3}
+  m_Name: RoundCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::FPSGame.RoundCatalog
+  zones:
+  - Zone 1
+  - Zone 2
+  rounds:
+  - zoneId: Zone 1
+    description: Factory map assault. Kill the Boos. This is the first mission.
+    displayName: Round 1
+    scenePath: Assets/Game/Scenes/Round 1-1.unity
+    sceneName: Round 1-1
+    hasBoss: 1
+    timeLimitSeconds: 63
+    enemySpawnCount: 16
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 5
+    acs17AutoCannonCount: 1
+    acs17LightningGunCount: 1
+    lgtLightningGunCount: 1
+    rlvLightningGunCount: 1
+    tankCannonCount: 1
+    tankGoussGunCount: 1
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 1
+    weatherRainIntensity: 0.4
+    weatherRainAudio: 1
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.3
+    weatherFog: 0
+    weatherFogIntensity: 0.121
+  - zoneId: Zone 2
+    description: Industrial map assault. Defeat the commander.
+    displayName: Round 1
+    scenePath: Assets/Game/Scenes/Round 2-1.unity
+    sceneName: Round 2-1
+    hasBoss: 0
+    timeLimitSeconds: 0
+    enemySpawnCount: 16
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 1
+    droneSpawnCount: 5
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 2
+    description: Industrial map assault. Defeat the commander.
+    displayName: Round 2
+    scenePath: Assets/Game/Scenes/Round 2-2.unity
+    sceneName: Round 2-2
+    hasBoss: 1
+    timeLimitSeconds: 63
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 1
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 2
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 3
+    scenePath: Assets/Game/Scenes/Round 2-3.unity
+    sceneName: Round 2-3
+    hasBoss: 1
+    timeLimitSeconds: 0
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 2
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 4
+    scenePath: Assets/Game/Scenes/Round 2-4.unity
+    sceneName: Round 2-4
+    hasBoss: 1
+    timeLimitSeconds: 0
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 2
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 5
+    scenePath: Assets/Game/Scenes/Round 2-5.unity
+    sceneName: Round 2-5
+    hasBoss: 1
+    timeLimitSeconds: 0
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 2
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 6
+    scenePath: Assets/Game/Scenes/Round 2-6.unity
+    sceneName: Round 2-6
+    hasBoss: 1
+    timeLimitSeconds: 0
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 1
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 2
+    scenePath: Assets/Game/Scenes/Round 1-2.unity
+    sceneName: Round 1-2
+    hasBoss: 1
+    timeLimitSeconds: 63
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 1
+    droneSpawnCount: 5
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 1
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 3
+    scenePath: Assets/Game/Scenes/Round 1-3.unity
+    sceneName: Round 1-3
+    hasBoss: 0
+    timeLimitSeconds: 0
+    enemySpawnCount: 20
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 1
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 4
+    scenePath: Assets/Game/Scenes/Round 1-4.unity
+    sceneName: Round 1-4
+    hasBoss: 1
+    timeLimitSeconds: 63
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
+  - zoneId: Zone 1
+    description: Survive the assault. Defeat the commander.
+    displayName: Round 5
+    scenePath: Assets/Game/Scenes/Round 1-5.unity
+    sceneName: Round 1-5
+    hasBoss: 1
+    timeLimitSeconds: 90
+    enemySpawnCount: 12
+    spawnNormalEnemies: 1
+    spawnSelfDestruct: 1
+    spawnDrones: 0
+    droneSpawnCount: 3
+    acs17AutoCannonCount: 0
+    acs17LightningGunCount: 0
+    lgtLightningGunCount: 0
+    rlvLightningGunCount: 0
+    tankCannonCount: 0
+    tankGoussGunCount: 0
+    weatherSnow: 0
+    weatherSnowIntensity: 0.55
+    weatherRain: 0
+    weatherRainIntensity: 0.6
+    weatherRainAudio: 0
+    weatherDarkClouds: 0
+    weatherCloudIntensity: 0.7
+    weatherFog: 0
+    weatherFogIntensity: 0.55
