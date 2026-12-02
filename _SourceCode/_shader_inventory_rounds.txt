@@ -1,0 +1,169 @@
+=== ENVIRONMENT / PACK PATH HITS (materials + prefab refs) ===
+Round 1-1: {'PretoriusLab/ModularFactoryEnvironment': 169, 'Knife/PRO Effects': 47, 'Assets/Game/': 42, 'UNI VFX': 8, 'BattleMechPack': 4}
+Round 1-2: {'PretoriusLab/ModularFactoryEnvironment': 169, 'Knife/PRO Effects': 47, 'Assets/Game/': 42, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 1-3: {'PretoriusLab/ModularFactoryEnvironment': 169, 'Knife/PRO Effects': 47, 'Assets/Game/': 42, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 1-4: {'PretoriusLab/ModularFactoryEnvironment': 169, 'Knife/PRO Effects': 47, 'Assets/Game/': 42, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 1-5: {'PretoriusLab/ModularFactoryEnvironment': 169, 'Knife/PRO Effects': 47, 'Assets/Game/': 42, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 2-1: {'RPG_FPS_game_assets_industrial': 83, 'Knife/PRO Effects': 47, 'Assets/Game/': 44, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 2-2: {'RPG_FPS_game_assets_industrial': 82, 'Knife/PRO Effects': 47, 'Assets/Game/': 44, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 2-3: {'RPG_FPS_game_assets_industrial': 83, 'Knife/PRO Effects': 47, 'Assets/Game/': 44, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 2-4: {'RPG_FPS_game_assets_industrial': 83, 'Knife/PRO Effects': 47, 'Assets/Game/': 44, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 2-5: {'RPG_FPS_game_assets_industrial': 83, 'Knife/PRO Effects': 47, 'Assets/Game/': 44, 'BattleMechPack': 3, 'UNI VFX': 2}
+Round 2-6: {'RPG_FPS_game_assets_industrial': 124, 'Knife/PRO Effects': 47, 'Assets/Game/': 44, 'BattleMechPack': 3, 'UNI VFX': 2}
+
+=== DISTINCT SHADERS: 12 ===
+---
+Name: (unresolved)
+GUID: 0000000000000000f000000000000000
+Path: (NOT RESOLVED)
+Type: Missing
+Quality tier: Unknown/medium
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 4
+  mat: c:\Users\Administrator\FPSGame\Assets\PretoriusLab\ModularFactoryEnvironment\Skybox\AllSky_Night_MoonBurst Equirect.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Particles\Dust\Dust_v1\Source\Dust_v1.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Particles\Smoke\Smoke_v1\Source\New Material.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Textures\Skyboxes\Skybox_v9.mat
+---
+Name: Knife/Distortion
+GUID: e97ab1a93bc08884a9cf20152f5c0b9d
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Shaders\Distortion.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 3
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Distortion Noise Ring.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Distortion Plasma Explosion.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Distortion Small Rocket Explosion.mat
+---
+Name: Knife/Fire
+GUID: 4b8e1c715775b2e4da103c23f591ec31
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Shaders\Fire.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 4
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Fire 1.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Fire 2.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Fire.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Plasma.mat
+---
+Name: Knife/Fresnel
+GUID: 4fe145ff196bca546bacffe9651c24de
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Shaders\Fresnel.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 1
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Electric Ball Sphere.mat
+---
+Name: Knife/Lightning
+GUID: 0586ecc4d71445441b98230d5a0e7bca
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Shaders\Lightning.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 2
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Lightning Connecting Main.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Lightning Connecting.mat
+---
+Name: Knife/MuzzleFlash
+GUID: 4fb17d74d6d270640871e5cf978a1aa2
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Shaders\Muzzleflash.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 4
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Muzzleflash 1.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Muzzleflash Blue.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Muzzleflash Lightning Double Ball.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Muzzleflash Lightning.mat
+---
+Name: Knife/Particle Channel Packed
+GUID: 5c8eae1900fd5324199b816f4f4a3bb5
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Shaders\Particle Channel Packed.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 10
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Blue Plasma Shockwave.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Explosion 2.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Explosion Lightning.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Explosion Molotov.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Explosion.mat
+---
+Name: Knife/Particle Channel Packed Unlit
+GUID: 895b2f1ffab5108428b6e73de20b5448
+Path: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Shaders\Particle Channel Packed Unlit.shader
+Type: Shader
+Quality tier: HQ-custom/sci-fi/VFX
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 1
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Particles\Materials\Explosion Small Rocket.mat
+---
+Name: Universal Render Pipeline/Lit
+GUID: 933532a4fcc9baf4fa0491de14d08ed7
+Path: c:\Users\Administrator\FPSGame\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1\Shaders\Lit.shader
+Type: Shader
+Quality tier: HQ-URP Lit/PBR
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 83
+  mat: c:\Users\Administrator\FPSGame\Assets\Art\BattleMechPack\Ironclad\Materials\IroncladSci-FiMaterial.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Art\BattleMechPack\Obliterator\Materials\Obliterator_Teal.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Art\BattleMechPack\Obliterator\Materials\Obliterator_Violet.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\EnemyColors\hand01_Blue.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\EnemyColors\hand02_Red.mat
+---
+Name: Universal Render Pipeline/Particles/Unlit
+GUID: 0406db5a14f94604a8c57ccfbc9f3b46
+Path: c:\Users\Administrator\FPSGame\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1\Shaders\Particles\ParticlesUnlit.shader
+Type: Shader
+Quality tier: URP Particles (medium)
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 10
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\M_TacticalParticles.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Auto Aim Laser.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Small Lightnings.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Sparks Blaster Laser.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Knife\PRO Effects Sci fi FX\Materials\Sparks Lightning.mat
+---
+Name: Universal Render Pipeline/Unlit
+GUID: 650dd9526735d5b46b79224bc6e94025
+Path: c:\Users\Administrator\FPSGame\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1\Shaders\Unlit.shader
+Type: Shader
+Quality tier: URP Unlit (simple)
+Rounds: Round 1-1, Round 1-2, Round 1-3, Round 1-4, Round 1-5, Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 7
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\M_Bullet_Boss.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\M_Bullet_Handgun01.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\M_Bullet_Handgun02.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\M_Bullet_Handgun03.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\Game\Materials\M_Bullet_Handgun04.mat
+---
+Name: Universal Render Pipeline/Simple Lit
+GUID: 8d2bb70cbf9db8d4da26e15b26e74248
+Path: c:\Users\Administrator\FPSGame\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1\Shaders\SimpleLit.shader
+Type: Shader
+Quality tier: HQ-URP Lit/PBR
+Rounds: Round 2-1, Round 2-2, Round 2-3, Round 2-4, Round 2-5, Round 2-6
+Material refs: 36
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Barrels\Barrel_v1\Source\Barrel_v1.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Barrels\Barrel_v2\Source\Barrel_v2.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Barrels\Barrel_v3\Source\Barrel_v3.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Boxes\Wooden_box_v1\Source\Wooden_box_v1.mat
+  mat: c:\Users\Administrator\FPSGame\Assets\RPG_FPS_game_assets_industrial\Buildings\Industrial\Hangars\Hangar_v1\Source\Hangar_v1.mat
+
+Zone1-only shaders: 0
+Zone2-only shaders: 1
+Shared across zones: 11
+
+=== MATERIAL SET EQUALITY (env reuse) ===
+Round 1-1 vs Round 1-2: identical=False, counts 126 / 125
+Round 1-1 vs Round 1-3: identical=False, counts 126 / 125
+Round 1-1 vs Round 1-4: identical=False, counts 126 / 125
+Round 1-1 vs Round 1-5: identical=False, counts 126 / 125
+Round 2-1 vs Round 2-2: identical=True, counts 79 / 79
+Round 2-1 vs Round 2-3: identical=True, counts 79 / 79
+Round 2-1 vs Round 2-4: identical=True, counts 79 / 79
+Round 2-1 vs Round 2-5: identical=True, counts 79 / 79
+Round 2-1 vs Round 2-6: identical=False, counts 79 / 88
