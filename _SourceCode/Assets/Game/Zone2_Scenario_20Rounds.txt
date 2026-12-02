@@ -1,0 +1,163 @@
+Zone 2 — 20 Round Scenario
+Industrial map (Road_block cover). Simple progression.
+Fields match RoundEntry: hasBoss, timeLimitSeconds, enemySpawnCount, spawnDrones, droneSpawnCount.
+
+Round 1
+  description: Industrial warmup. Clear the first wave.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 8
+  spawnDrones: false
+  droneSpawnCount: 0
+
+Round 2
+  description: More grunts push the road block.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 10
+  spawnDrones: false
+  droneSpawnCount: 0
+
+Round 3
+  description: First drones join the assault.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 12
+  spawnDrones: true
+  droneSpawnCount: 2
+
+Round 4
+  description: Survive until the commander arrives.
+  hasBoss: true
+  timeLimitSeconds: 45
+  enemySpawnCount: 12
+  spawnDrones: false
+  droneSpawnCount: 0
+
+Round 5
+  description: Longer hold, then boss.
+  hasBoss: true
+  timeLimitSeconds: 50
+  enemySpawnCount: 14
+  spawnDrones: true
+  droneSpawnCount: 2
+
+Round 6
+  description: Quota clear — no boss.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 16
+  spawnDrones: true
+  droneSpawnCount: 3
+
+Round 7
+  description: Mid-tier boss fight.
+  hasBoss: true
+  timeLimitSeconds: 55
+  enemySpawnCount: 14
+  spawnDrones: false
+  droneSpawnCount: 0
+
+Round 8
+  description: Dense grunt push with drones.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 18
+  spawnDrones: true
+  droneSpawnCount: 3
+
+Round 9
+  description: Boss arrives after a short fight.
+  hasBoss: true
+  timeLimitSeconds: 55
+  enemySpawnCount: 16
+  spawnDrones: true
+  droneSpawnCount: 3
+
+Round 10
+  description: Midpoint — clear a large wave.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 20
+  spawnDrones: true
+  droneSpawnCount: 4
+
+Round 11
+  description: Boss under drone pressure.
+  hasBoss: true
+  timeLimitSeconds: 60
+  enemySpawnCount: 16
+  spawnDrones: true
+  droneSpawnCount: 4
+
+Round 12
+  description: No boss — high grunt count.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 22
+  spawnDrones: false
+  droneSpawnCount: 0
+
+Round 13
+  description: Standard boss timing.
+  hasBoss: true
+  timeLimitSeconds: 63
+  enemySpawnCount: 18
+  spawnDrones: true
+  droneSpawnCount: 4
+
+Round 14
+  description: Heavy drone round, no boss.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 20
+  spawnDrones: true
+  droneSpawnCount: 5
+
+Round 15
+  description: Long hold before the commander.
+  hasBoss: true
+  timeLimitSeconds: 70
+  enemySpawnCount: 18
+  spawnDrones: true
+  droneSpawnCount: 5
+
+Round 16
+  description: Pure grunt grind.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 24
+  spawnDrones: true
+  droneSpawnCount: 5
+
+Round 17
+  description: Late-game boss.
+  hasBoss: true
+  timeLimitSeconds: 75
+  enemySpawnCount: 20
+  spawnDrones: true
+  droneSpawnCount: 5
+
+Round 18
+  description: Near-final quota clear.
+  hasBoss: false
+  timeLimitSeconds: 0
+  enemySpawnCount: 26
+  spawnDrones: true
+  droneSpawnCount: 6
+
+Round 19
+  description: Hard boss with full drone support.
+  hasBoss: true
+  timeLimitSeconds: 80
+  enemySpawnCount: 22
+  spawnDrones: true
+  droneSpawnCount: 6
+
+Round 20
+  description: Final industrial assault. Defeat the commander.
+  hasBoss: true
+  timeLimitSeconds: 90
+  enemySpawnCount: 24
+  spawnDrones: true
+  droneSpawnCount: 8
